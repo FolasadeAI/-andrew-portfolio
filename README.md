@@ -29,7 +29,7 @@
  This profile documents my progression from computer fundamentals and networking into hands-on cybersecurity analysis.
  ## Current Documentation
 - Windows Security Analysis
-- Network Investigation Practicals
+- Network Investigation Practical
 - Process and Service Analysis
 - Event Log Investigation
 - Firewall Analysis
@@ -41,15 +41,3 @@
 - Cybersecurity Investigation projects  
  ## Projects & Documentation
  This profile documents my progression from computer fundamentals and networking into hands-on cybersecurity analysis.
- ## Current Documentation
-- Windows Security Analysis
-- Network Investigation Practicals
-- Process and Service Analysis
-- Event Log Investigation
-- Firewall Analysis
-- Windows Persistence Analysis
- ## Upcoming Projects
-- Linux Security Labs
-- Python Security Automation
-- Network Analysis Labs
-- Cybersecurity Investigation Projects
